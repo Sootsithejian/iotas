@@ -86,7 +86,7 @@ app.post("/reservaciones", async (req,res) => {
         where:{ id: lugar_id},
     });
     if (!lugar) return res.status(404).json({ error: "No existe"});
-    if (!lugar.ocupado) return res.status(409).json({ error: "Esta ocupado"});
+    if (lugar.ocupado) return res.status(409).json({ error: "Esta ocupado"});
 
     const activa = await prisma.reservacion.findFirst({
         where: { lugar_id, estado: "activa", expiraEn: {gt: new Date()}},

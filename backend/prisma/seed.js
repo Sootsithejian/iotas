@@ -5,12 +5,12 @@ const prisma = new PrismaClient();
 
 
 const dispotivos_mac = [
-    { mac: "D4:E9:F4:77:E2:58", lugarId: 1},
-    { mac: "8C:94:DF:90:D6:4C", lugarId: 2},
-    { mac: "8C:94:DF:48:20:60", lugarId: 3},
-    { mac: "F0:24:F9:0C:68:04", lugarId: 4},
-    { mac: "70:4B:CA:8F:22:40", lugarId: 5},
-    { mac: "B0:CB:D8:E8:EA:EC", lugarId: 6},
+    { mac: "", lugarId: 1},
+    { mac: "", lugarId: 2},
+    { mac: "", lugarId: 3},
+    { mac: "", lugarId: 4},
+    { mac: "", lugarId: 5},
+    { mac: "", lugarId: 6},
 
 ];
 

@@ -104,8 +104,7 @@ h2{font-size:32px;margin-bottom:4px}
 <main>
   <section class="portada">
     <div class="top"><span>Estacionamiento techado</span><div id="conexion"><i></i><span>Conectando…</span></div></div>
-    <h1>Plaza Central</h1>
-    <p class="dir">Av. Principal 120, Centro · Abierto las 24 horas</p>
+    <h1>La Salle Bajio</h1>
     <svg class="skyline" viewBox="0 0 900 150" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
       <g fill="#1a2733"><rect x="20" y="70" width="70" height="80"/><rect x="100" y="40" width="55" height="110"/><rect x="170" y="85" width="60" height="65"/><rect x="660" y="55" width="70" height="95"/><rect x="745" y="80" width="60" height="70"/><rect x="820" y="45" width="65" height="105"/></g>
       <g><rect x="270" y="30" width="360" height="120" rx="4" fill="#2b313a"/>
@@ -227,7 +226,7 @@ function pintarPiso() {
   const ls = lugaresDe(pisoActual), n = Math.max(ls.length, 1);
   const W = Math.min(130, ANCHO / n), ini = X0 + (ANCHO - W * n) / 2;
   const cx = (i) => ini + W / 2 + i * W;
-  $("tituloPiso").textContent = `Piso ${pisoActual}`;
+  $("tituloPiso").textContent = `Piso 2`;
   $("subPiso").textContent = `${libresDe(pisoActual)} lugares libres. Toca uno para elegirlo.`;
 
   const actual = ls.find((l) => l.id === destinoId && estadoDe(l) === "libre");
